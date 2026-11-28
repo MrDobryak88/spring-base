@@ -12,7 +12,7 @@
     </parent>
 
     <groupId>dev.MrDobryak</groupId>
-    <artifactId>jobradar</artifactId>
+    <artifactId>spring-base</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>jobradar</name>
     <description>Сбор вакансий и аналитика навыков</description>
