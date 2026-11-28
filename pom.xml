@@ -12,10 +12,10 @@
     </parent>
 
     <groupId>dev.MrDobryak</groupId>
-    <artifactId>jobradar</artifactId>
+    <artifactId>spring-base</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>jobradar</name>
-    <description>Сбор вакансий и аналитика навыков</description>
+    <name>app</name>
+    <description>Шаблонный репозиторий для Spring RESTAPI сервисов</description>
 
     <properties>
         <java.version>21</java.version>
