@@ -1,13 +1,19 @@
 name: CI
+permissions:
+  contents: read
+concurrency:
+  cancel-in-progress: true
+  group: ${{github.workflow}}-${{github.ref}}
 
 on:
   pull_request:
   push:
-    branches: '*'
+    branches: 'main'
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 

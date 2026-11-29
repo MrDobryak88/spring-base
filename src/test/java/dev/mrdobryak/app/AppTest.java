@@ -1,4 +1,4 @@
-package org.example;
+package dev.mrdobryak.app;
 
 import junit.framework.Test;
 import junit.framework.TestCase;
